@@ -64,7 +64,7 @@ These values are **embedded outputs in the original `.mlx` files**. MATLAB was u
 | [`matlab/live/project1/`](matlab/live/project1/) | Original Project 1 Live Script and its two helper functions. |
 | [`matlab/live/project1_alternate/`](matlab/live/project1_alternate/) | Alternate Project 1 Live Script with a different saved output. |
 | [`matlab/live/project2/`](matlab/live/project2/) | Original Project 2 Live Script, standalone `.m` script, and helpers. |
-| [`matlab/readable/`](matlab/readable/) | Code cells extracted verbatim from the main `.mlx` files into GitHub-readable `.m` files. Calculations have not been silently repaired. |
+| [`matlab/readable/`](matlab/readable/) | Code cells transcribed from the main `.mlx` files into GitHub-readable `.m` files, with section headings added. Calculations have not been silently repaired. |
 | [`figures/`](figures/) | Figures extracted from the saved MATLAB Live Script outputs. |
 | [`data/sea_states.csv`](data/sea_states.csv) | The 11 input pairs transcribed from the assignment. |
 | [`docs/method-and-inputs.md`](docs/method-and-inputs.md) | Mathematical model, parameters, and both computational paths. |
